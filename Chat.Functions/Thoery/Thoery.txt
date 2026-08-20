@@ -1,0 +1,191 @@
+﻿SignalR — How it works in this POC
+1. What is SignalR?
+
+SignalR is a real-time communication framework.
+
+Normally, Angular calls an API:
+
+Angular
+   │
+   │ HTTP POST
+   ▼
+Backend
+   │
+   ▼
+Response
+
+The browser has to make another request to know whether something changed.
+
+With SignalR:
+
+Angular
+   │
+   │ establish connection
+   ▼
+SignalR
+   │
+   │ persistent connection
+   │
+   ├───────────────┐
+   ▼               ▼
+Angular A       Angular B
+
+Once connected, the server can push a message to clients immediately.
+
+2. Our architecture
+
+Your POC now has this architecture:
+
+                         ┌─────────────────────┐
+                         │      Angular        │
+                         │    Add Content      │
+                         └──────────┬──────────┘
+                                    │
+                                    │ HTTP POST
+                                    ▼
+                         ┌─────────────────────┐
+                         │   Azure Function    │
+                         │     Function1       │
+                         └──────────┬──────────┘
+                                    │
+                                    ▼
+                         ┌─────────────────────┐
+                         │  AI Content Safety  │
+                         │    (Moderation)     │
+                         └──────────┬──────────┘
+                                    │
+                              Approved
+                                    │
+                                    ▼
+                         ┌─────────────────────┐
+                         │    Azure SignalR    │
+                         │       chatHub       │
+                         └──────────┬──────────┘
+                                    │
+                         broadcast "newPost"
+                                    │
+                  ┌─────────────────┼─────────────────┐
+                  ▼                 ▼                 ▼
+             Angular A         Angular B         Angular C
+             Browser 1         Browser 2         Browser 3
+
+The critical point:
+
+Angular does not directly broadcast the post.
+
+The Azure Function does.
+
+3. How Angular establishes the SignalR connection
+
+When DisplayFeed loads:
+
+await this.signalRService.startConnection();
+
+Your Angular service first calls:
+
+GET http://localhost:7172/api/negotiate
+
+The negotiate Function uses:
+
+[SignalRConnectionInfoInput(
+    HubName = "chatHub",
+    ConnectionStringSetting = "AzureSignalRConnectionString")]
+
+Azure SignalR generates:
+
+{
+  "url": "https://farukh-chat-signalr.service.signalr.net/client/?hub=chatHub",
+  "accessToken": "..."
+}
+
+Angular then uses that information:
+
+this.hubConnection = new HubConnectionBuilder()
+    .withUrl(connectionInfo.url, {
+        accessTokenFactory: () => connectionInfo.accessToken
+    })
+    .withAutomaticReconnect()
+    .build();
+
+Then:
+
+await this.hubConnection.start();
+
+A WebSocket connection is established.
+
+Your browser console showed:
+
+WebSocket connected to
+wss://farukh-chat-signalr.service.signalr.net/client/?hub=chathub
+
+That proves the client is connected.
+
+4. Why we open 3 browsers
+
+This is the easiest way to prove that broadcasting is actually working.
+
+Open:
+
+Browser 1 → /display-feed
+Browser 2 → /display-feed
+Browser 3 → /display-feed
+
+Each browser independently performs:
+
+GET /api/negotiate
+       ↓
+Azure Function
+       ↓
+Azure SignalR
+       ↓
+WebSocket connection
+
+So Azure SignalR now has:
+
+chatHub
+│
+├── Connection A
+├── Connection B
+└── Connection C
+
+Think of these as three separate users connected to the same live room.
+
+5. Angular listens for newPost
+
+Your Angular code:
+
+this.hubConnection.on('newPost', (post: Post) => {
+
+    console.log('New Post received:', post);
+
+    callback(post);
+
+});
+
+means:
+
+"Whenever the SignalR server sends an event called newPost, execute this function."
+
+It does not continuously request the server.
+
+The connection is already open.
+
+6. User submits a post
+
+Suppose Browser 1 submits:
+
+{
+    "displayName": "Farukh",
+    "country": "India",
+    "conflictZone": "Manipur",
+    "message": "I love Peace",
+    "consent": true
+}
+
+Angular sends:
+
+POST /api/Function1
+
+The request goes to:
+
+Azure Function

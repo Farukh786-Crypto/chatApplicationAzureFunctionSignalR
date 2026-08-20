@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Chat.Functions\\Chat.Functions.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Chat.SignalR\\Chat.SignalR.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\functions\\joingroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\functions\\joingroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\functions\\negotiate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\functions\\negotiate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\functions\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\functions\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\models\\addpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\models\\addpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\models\\functionoutpur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\models\\functionoutpur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\functions\\getposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\functions\\getposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\models\\conflictgroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\models\\conflictgroups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\functions\\databasehealthfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\functions\\databasehealthfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\chat.functions.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\chat.functions.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\data\\chatdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\data\\chatdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\data\\chatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\data\\chatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\thoery\\thoery.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\thoery\\thoery.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|d:\\development(imp)\\current\\spicex\\chatapplication\\chat.functions\\chat.functions\\migrations\\20260817111312_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75656ECE-7551-6C50-965F-C774041A89A2}|Chat.Functions\\Chat.Functions.csproj|solutionrelative:chat.functions\\migrations\\20260817111312_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JoinGroup.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\JoinGroup.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Functions\\JoinGroup.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\JoinGroup.cs",
+              "RelativeToolTip": "Chat.Functions\\Functions\\JoinGroup.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T11:03:58.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConflictGroups.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\ConflictGroups.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Models\\ConflictGroups.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\ConflictGroups.cs",
+              "RelativeToolTip": "Chat.Functions\\Models\\ConflictGroups.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T10:51:26.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DatabaseHealthFunction.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\DatabaseHealthFunction.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Functions\\DatabaseHealthFunction.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\DatabaseHealthFunction.cs",
+              "RelativeToolTip": "Chat.Functions\\Functions\\DatabaseHealthFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T10:49:15.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetPosts.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\GetPosts.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Functions\\GetPosts.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\GetPosts.cs",
+              "RelativeToolTip": "Chat.Functions\\Functions\\GetPosts.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T11:53:57.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260817111312_InitialMigration.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Migrations\\20260817111312_InitialMigration.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Migrations\\20260817111312_InitialMigration.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Migrations\\20260817111312_InitialMigration.cs",
+              "RelativeToolTip": "Chat.Functions\\Migrations\\20260817111312_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T11:13:13.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ChatDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Data\\ChatDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Data\\ChatDbContextFactory.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Data\\ChatDbContextFactory.cs",
+              "RelativeToolTip": "Chat.Functions\\Data\\ChatDbContextFactory.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T11:06:40.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Program.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Program.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Program.cs",
+              "RelativeToolTip": "Chat.Functions\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T10:51:31.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChatDbContext.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Data\\ChatDbContext.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Data\\ChatDbContext.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Data\\ChatDbContext.cs",
+              "RelativeToolTip": "Chat.Functions\\Data\\ChatDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T10:50:28.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Models\\Post.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\Post.cs",
+              "RelativeToolTip": "Chat.Functions\\Models\\Post.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T10:44:27.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "addPost.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\addPost.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Models\\addPost.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\addPost.cs",
+              "RelativeToolTip": "Chat.Functions\\Models\\addPost.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T10:43:38.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FunctionOutpur.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\FunctionOutpur.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Models\\FunctionOutpur.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Models\\FunctionOutpur.cs",
+              "RelativeToolTip": "Chat.Functions\\Models\\FunctionOutpur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T09:24:42.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Chat.Functions.csproj",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Chat.Functions.csproj",
+              "RelativeDocumentMoniker": "Chat.Functions\\Chat.Functions.csproj",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Chat.Functions.csproj",
+              "RelativeToolTip": "Chat.Functions\\Chat.Functions.csproj",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwBwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-17T09:22:12.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Thoery.txt",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Thoery\\Thoery.txt",
+              "RelativeDocumentMoniker": "Chat.Functions\\Thoery\\Thoery.txt",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Thoery\\Thoery.txt",
+              "RelativeToolTip": "Chat.Functions\\Thoery\\Thoery.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-13T07:47:32.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\Function1.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Functions\\Function1.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\Function1.cs",
+              "RelativeToolTip": "Chat.Functions\\Functions\\Function1.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAowJ8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T06:42:51.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\local.settings.json",
+              "RelativeDocumentMoniker": "Chat.Functions\\local.settings.json",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\local.settings.json",
+              "RelativeToolTip": "Chat.Functions\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-13T06:40:14.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Negotiate.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\Negotiate.cs",
+              "RelativeDocumentMoniker": "Chat.Functions\\Functions\\Negotiate.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\SpiceX\\ChatApplication\\Chat.Functions\\Chat.Functions\\Functions\\Negotiate.cs",
+              "RelativeToolTip": "Chat.Functions\\Functions\\Negotiate.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T05:59:20.442Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
